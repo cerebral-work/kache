@@ -24,6 +24,10 @@ ignore = [
   # protocol's event types. Moving to `time` or `jiff` is its own change;
   # re-evaluate when that lands or a vulnerability is reported.
   "RUSTSEC-2026-0543",
+  # RUSTSEC-2026-0620: curve25519-dalek 4.1.3 (via ssh-key 0.6 / ed25519-dalek 2) is affected
+  # only when compiled with nightly rustc on AVX-512 IFMA; rust-toolchain.toml pins stable (workaround).
+  # Direct curve25519-dalek 5.x is already bumped to >= 5.1.0.
+  "RUSTSEC-2026-0620",
 ]
 
 [bans]
