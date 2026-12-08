@@ -63,7 +63,7 @@ audit: ## Run cargo-deny advisories, licenses, bans, and sources across every me
 	repo_root="$$(pwd)"; \
 	for member in "$${members[@]}" fuzz; do \
 		echo "── cargo deny check ($$member) ──"; \
-		( cd "$$repo_root/$$member" && cargo deny check --config "$$repo_root/deny.toml" ); \
+		( cd "$$repo_root/$$member" && cargo deny --config "$$repo_root/deny.toml" check ); \
 	done
 
 deny: audit ## Alias for audit
