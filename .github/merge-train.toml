@@ -1,0 +1,4 @@
+# Opt-in for the Glaeda parallel-DAG merge train (vilicus-merge-train).
+enabled = true
+mode = "glaeda"
+max_batch = 4
